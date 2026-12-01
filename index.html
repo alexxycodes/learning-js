@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TESTING DOM TO GET ELEMENTS</title>
+    <style>
+        *, *::after,*::before{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            min-height: 100vh;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .card{
+            display: flex;
+            flex-direction: column;
+            /* gap: 1rem; */
+            background:linear-gradient(rgba(255, 255, 255, 0.5)), url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuruC9k6wAJI0MFjyFrMjCmEx_vdYaXQE7ZBoBoNmMJ87slQO-Nsoc_j0k50wnyIA6oOlRJJu4RuYeKQaS469oGuyr35897-1Q5oA2o8Ijzg&s=10);
+            background-repeat: no-repeat;
+            background-position-x: -30px;
+            background-size: cover;
+            border-top-right-radius: 20px;
+            border-bottom-right-radius: 20px;
+            height: 350px;
+            width: 320px;
+            border: solid blue 2px;
+            
+        }
+        .card-header, .main-top, .main-bottom {
+            display: flex;
+            flex: 1;
+            align-items: flex-start;
+            justify-content: space-between;
+            padding: .3rem .7rem;
+        }
+
+        .card-main{
+            background-color: rgba(33, 34, 34, 0.7);
+            display: flex;
+            flex-direction: column;
+            color: white;
+             border-bottom-right-radius: 20px;
+        }
+        .bottom-item:first-child{
+            border-right: 3px solid white;
+            padding-right: .6rem;
+            /* background-color: aqua; */
+        }
+        h3>span{
+            vertical-align: super;
+            font-size: small;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <h3>Starter</h3>
+            <p>6-Months Plan</p>
+        </div>
+        <div class="card-main">
+            <div class="main-top">
+                <h3><span>$</span>344.00</h3>
+                <button type="submit">Select</button>
+            </div>
+            <div class="main-bottom">
+                <div class="bottom-item">
+                    <p>* Downloads per day</p>
+                    <p>Movies:3 | Series:10</p>
+                </div>
+                <div class="bottom-item">
+                    <p>* Unlimited watching</p>
+                    <p>* Full-term payment</p>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+</body>
+</html>
